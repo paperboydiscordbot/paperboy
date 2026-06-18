@@ -1,4 +1,4 @@
-# Privacy Policy
+# Paperboy Discord App - Privacy Policy
 
 **Last Updated:** June 18, 2026
 
